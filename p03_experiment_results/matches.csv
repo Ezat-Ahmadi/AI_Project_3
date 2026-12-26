@@ -1,0 +1,13 @@
+﻿score_solaris,score_vesper,winner,plies,reason,algorithm_p0,algorithm_p1,random_side,avg_nodes_solaris_ai,avg_ms_solaris_ai,avg_nodes_vesper_ai,avg_ms_vesper_ai,match_type,match_id
+12,13,Vesper,26,Solaris trapped (+6 Vesper),Minimax,Alpha-Beta,,156.62,12.3153,218.31,29.9844,AI_vs_AI,AI_Minimax_vs_AlphaBeta
+16,7,Solaris,21,Vesper trapped (+6 Solaris),Alpha-Beta,Minimax,,215.91,34.1105,110.40,11.5580,AI_vs_AI,AI_AlphaBeta_vs_Minimax
+14,6,Solaris,27,All relics claimed,Minimax,Expectimax,,146.43,12.7177,702.38,55.7539,AI_vs_AI,AI_Minimax_vs_Expectimax
+13,13,Draw,24,Solaris trapped (+6 Vesper),Expectimax,Minimax,,693.58,53.4283,125.92,9.5409,AI_vs_AI,AI_Expectimax_vs_Minimax
+13,7,Solaris,25,All relics claimed,Alpha-Beta,Expectimax,,189.62,26.0205,693.25,52.9717,AI_vs_AI,AI_AlphaBeta_vs_Expectimax
+12,14,Vesper,34,Solaris trapped (+6 Vesper),Expectimax,Alpha-Beta,,699.12,53.1565,189.18,23.8665,AI_vs_AI,AI_Expectimax_vs_AlphaBeta
+10,8,Solaris,16,Solaris trapped (+6 Vesper),Minimax,Random,Vesper,124.38,9.7599,,,AI_vs_Random,Minimax_vs_Random_P1
+6,18,Vesper,26,Solaris trapped (+6 Vesper),Random,Minimax,Solaris,,,126.23,9.5622,AI_vs_Random,Minimax_vs_Random_P2
+12,8,Solaris,22,Solaris trapped (+6 Vesper),Alpha-Beta,Random,Vesper,134.27,18.8845,,,AI_vs_Random,AlphaBeta_vs_Random_P1
+8,12,Vesper,15,Vesper trapped (+6 Solaris),Random,Alpha-Beta,Solaris,,,212.86,28.6244,AI_vs_Random,AlphaBeta_vs_Random_P2
+9,6,Solaris,14,Solaris trapped (+6 Vesper),Expectimax,Random,Vesper,648.43,49.0139,,,AI_vs_Random,Expectimax_vs_Random_P1
+11,14,Vesper,29,Vesper trapped (+6 Solaris),Random,Expectimax,Solaris,,,490.36,36.3353,AI_vs_Random,Expectimax_vs_Random_P2

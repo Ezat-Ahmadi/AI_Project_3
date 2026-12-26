@@ -1,0 +1,16 @@
+﻿state,depth,algorithm,action,score,nodes,elapsed_ms
+initial,1,Minimax,STEP_E,11.48993784,4,0.5828
+initial,1,Alpha-Beta,STEP_E,11.48993784,4,0.6093
+initial,1,Expectimax,STEP_E,11.48993784,4,0.4769
+initial,2,Minimax,STEP_E,-0.00000000,16,1.9756
+initial,2,Alpha-Beta,STEP_E,-0.00000000,7,1.0948
+initial,2,Expectimax,STEP_E,6.20385781,16,2.3483
+initial,3,Minimax,STEP_E,14.90444444,77,6.2409
+initial,3,Alpha-Beta,STEP_E,14.90444444,23,3.2744
+initial,3,Expectimax,STEP_E,26.43397824,77,7.6648
+initial,4,Minimax,STEP_E,0.00000000,382,33.7649
+initial,4,Alpha-Beta,STEP_E,0.00000000,39,7.1025
+initial,4,Expectimax,STEP_E,22.15447861,382,32.7781
+initial,5,Minimax,STEP_E,18.78862471,2036,187.4845
+initial,5,Alpha-Beta,STEP_E,18.78862471,134,23.4549
+initial,5,Expectimax,STEP_E,38.80272546,2036,179.4275

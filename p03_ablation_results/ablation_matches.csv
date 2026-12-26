@@ -1,0 +1,37 @@
+﻿variant,baseline_side,variant_side,depth,final_ply,solaris_score,vesper_score,baseline_score,variant_score,baseline_score_diff,winner,terminal_reason,baseline_moves,variant_moves,baseline_avg_nodes,variant_avg_nodes,baseline_avg_ms,variant_avg_ms,seed,opening_ply
+no_material,0,1,3,36,14,7,14,7,7,baseline,All relics claimed,15,15,23.93,36.13,3.1430,4.0373,101,6
+no_material,1,0,3,36,10,9,9,10,-1,variant,Turn limit reached,15,15,19.40,51.93,2.2674,5.4539,101,6
+no_material,0,1,3,36,16,3,16,3,13,baseline,Turn limit reached,15,15,26.67,32.67,2.7927,3.1581,202,6
+no_material,1,0,3,19,13,6,6,13,-7,variant,Vesper trapped (+6 Solaris),6,7,23.00,50.57,2.9643,6.0964,202,6
+no_material,0,1,3,36,14,6,14,6,8,baseline,Turn limit reached,15,15,19.00,32.20,2.1692,3.0619,303,6
+no_material,1,0,3,25,11,9,9,11,-2,variant,All relics claimed,9,10,24.67,36.60,3.1041,4.0278,303,6
+no_mobility,0,1,3,32,13,7,13,7,6,baseline,All relics claimed,13,13,41.69,26.23,5.9105,4.2451,101,6
+no_mobility,1,0,3,32,13,7,7,13,-6,variant,All relics claimed,13,13,24.54,43.46,3.6618,5.5229,101,6
+no_mobility,0,1,3,30,11,14,11,14,-3,variant,Solaris trapped (+6 Vesper),12,12,28.50,22.00,3.5206,2.9051,202,6
+no_mobility,1,0,3,26,12,14,14,12,2,baseline,Solaris trapped (+6 Vesper),10,10,23.60,27.40,3.2110,3.7796,202,6
+no_mobility,0,1,3,32,12,13,12,13,-1,variant,Solaris trapped (+6 Vesper),13,13,17.23,19.23,2.1348,2.1653,303,6
+no_mobility,1,0,3,28,12,13,13,12,1,baseline,Solaris trapped (+6 Vesper),11,11,19.00,18.91,5.5133,3.0290,303,6
+no_territory,0,1,3,23,20,6,20,6,14,baseline,Vesper trapped (+6 Solaris),9,8,34.33,22.25,5.0610,3.1275,101,6
+no_territory,1,0,3,23,20,6,6,20,-14,variant,Vesper trapped (+6 Solaris),8,9,22.25,34.33,3.6333,4.9305,101,6
+no_territory,0,1,3,28,11,14,11,14,-3,variant,Solaris trapped (+6 Vesper),11,11,27.00,22.73,3.7644,3.0639,202,6
+no_territory,1,0,3,28,11,14,14,11,3,baseline,Solaris trapped (+6 Vesper),11,11,22.73,27.00,2.7666,3.2389,202,6
+no_territory,0,1,3,32,12,13,12,13,-1,variant,Solaris trapped (+6 Vesper),13,13,17.62,18.77,2.1602,2.1430,303,6
+no_territory,1,0,3,32,12,13,13,12,1,baseline,Solaris trapped (+6 Vesper),13,13,18.46,18.38,2.6276,2.5922,303,6
+no_relic_potential,0,1,3,36,13,7,13,7,6,baseline,All relics claimed,15,15,33.67,22.20,3.9000,2.9731,101,6
+no_relic_potential,1,0,3,23,20,6,6,20,-14,variant,Vesper trapped (+6 Solaris),8,9,22.25,33.67,3.1676,3.9968,101,6
+no_relic_potential,0,1,3,28,11,14,11,14,-3,variant,Solaris trapped (+6 Vesper),11,11,27.36,22.64,3.6043,3.2014,202,6
+no_relic_potential,1,0,3,33,18,8,8,18,-10,variant,Vesper trapped (+6 Solaris),13,14,18.23,27.07,2.3382,3.2362,202,6
+no_relic_potential,0,1,3,32,12,13,12,13,-1,variant,Solaris trapped (+6 Vesper),13,13,17.62,18.38,2.4442,2.3817,303,6
+no_relic_potential,1,0,3,32,12,13,13,12,1,baseline,Solaris trapped (+6 Vesper),13,13,18.46,17.46,2.1562,2.3844,303,6
+no_stability_shrine,0,1,3,23,20,6,20,6,14,baseline,Vesper trapped (+6 Solaris),9,8,34.33,22.25,5.3934,4.2537,101,6
+no_stability_shrine,1,0,3,23,20,6,6,20,-14,variant,Vesper trapped (+6 Solaris),8,9,22.25,34.33,3.9918,4.9509,101,6
+no_stability_shrine,0,1,3,30,11,14,11,14,-3,variant,Solaris trapped (+6 Vesper),12,12,25.25,22.00,3.5824,2.8459,202,6
+no_stability_shrine,1,0,3,28,11,14,14,11,3,baseline,Solaris trapped (+6 Vesper),11,11,22.73,27.00,2.8001,3.1734,202,6
+no_stability_shrine,0,1,3,32,12,13,12,13,-1,variant,Solaris trapped (+6 Vesper),13,13,17.62,18.85,2.0405,2.0601,303,6
+no_stability_shrine,1,0,3,28,12,14,14,12,2,baseline,Solaris trapped (+6 Vesper),11,11,20.18,20.82,2.3330,2.3893,303,6
+no_tactical_resources,0,1,3,34,13,7,13,7,6,baseline,All relics claimed,14,14,28.00,17.21,3.2259,2.2391,101,6
+no_tactical_resources,1,0,3,23,20,6,6,20,-14,variant,Vesper trapped (+6 Solaris),8,9,22.25,34.56,3.0724,4.1924,101,6
+no_tactical_resources,0,1,3,32,11,13,11,13,-2,variant,Solaris trapped (+6 Vesper),13,13,26.38,18.69,3.6007,2.9407,202,6
+no_tactical_resources,1,0,3,34,12,13,13,12,1,baseline,Solaris trapped (+6 Vesper),14,14,21.07,29.50,3.0398,4.0280,202,6
+no_tactical_resources,0,1,3,30,13,13,13,13,0,draw,Solaris trapped (+6 Vesper),12,12,20.33,27.25,3.6134,3.4060,303,6
+no_tactical_resources,1,0,3,32,12,13,13,12,1,baseline,Solaris trapped (+6 Vesper),13,13,18.46,17.77,2.7668,2.9469,303,6

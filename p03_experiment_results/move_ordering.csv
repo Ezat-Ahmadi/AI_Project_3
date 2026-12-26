@@ -1,0 +1,5 @@
+﻿snapshot,ply,depth,ordered_nodes,natural_nodes,node_reduction_percent,ordered_median_ms,natural_median_ms,ordered_time_change_percent
+opening_ply_0,0,4,39,103,62.136,7.4051,9.4374,-21.535
+early_midgame_ply_6,6,4,117,313,62.620,19.6598,25.8619,-23.982
+midgame_ply_12,12,4,51,173,70.520,7.8144,13.0473,-40.107
+late_midgame_ply_18,18,4,27,44,38.636,4.8608,3.6923,31.647
